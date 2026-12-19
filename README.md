@@ -2,7 +2,7 @@
 
 A small, honest learning project: a **ReAct-style AI agent loop in C#** that observes, thinks, acts with tools, and iterates until it can answer — with a deterministic mock LLM so it runs fully offline, and a pluggable OpenAI-compatible client for real models.
 
-Built by [Abhishek Rana (Avi)](https://github.com/abhipiu), Senior .NET Full-Stack Developer, while building AI-agent skills on top of 7+ years of .NET experience. This is a playground for learning agent patterns, not a production framework.
+Built by [Abhishek Rana (Avi)](https://github.com/avi-dotnet), Senior .NET Full-Stack Developer, while building AI-agent skills on top of 7+ years of .NET experience. This is a playground for learning agent patterns, not a production framework.
 
 ## What It Demonstrates
 
@@ -30,7 +30,7 @@ Each iteration, the agent sends the conversation (goal + prior thoughts, actions
 ### Offline demo (no API key needed)
 
 ```bash
-git clone https://github.com/abhipiu/ai-agent-playground-dotnet.git
+git clone https://github.com/avi-dotnet/ai-agent-playground-dotnet.git
 cd ai-agent-playground-dotnet
 dotnet run --project src/AgentPlayground
 ```
