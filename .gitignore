@@ -1,0 +1,21 @@
+## .NET build output
+bin/
+obj/
+out/
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio / IDE
+.vs/
+*.user
+*.suo
+.idea/
+*.swp
+
+## Secrets — API keys belong in environment variables, never in git
+.env
+*.local.json
+
+## OS files
+.DS_Store
+Thumbs.db
